@@ -62,9 +62,5 @@ The analysis provides insights into:
 * **Business Intelligence** — Translating data into strategic insights
 * **Data Visualisation** — Communicating findings through charts, heatmaps, and dashboards
 
-## 👥 Authors
 
-* **Mutsawashe** 
-* **Reeva**
-* **Jannat** 
 
