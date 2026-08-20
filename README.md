@@ -64,7 +64,7 @@ The analysis provides insights into:
 
 ## 👥 Authors
 
-* **Mutsawashe** — M01033270
-* **Reeva** — M01036971
-* **Jannat** — M01054592
+* **Mutsawashe** 
+* **Reeva**
+* **Jannat** 
 
